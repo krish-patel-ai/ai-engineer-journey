@@ -34,7 +34,7 @@ This is my learning log. The projects built on top of it live in their own repos
 ## How I work through a topic
 
 1. Implement the idea from scratch, with only NumPy where possible.
-2. Re-implement it with the standard library and compare results.
+2. Rebuild it with the standard library for the job (scikit-learn, LangChain) and compare results.
 3. Only mark a topic done once I have built something with it.
 
 ## Running the notebooks
