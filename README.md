@@ -1,90 +1,54 @@
-<div align="center">
+# AI Engineer Journey
 
-```
-░█████╗░██╗    ███████╗███╗░░██╗░██████╗░██╗███╗░░██╗███████╗███████╗██████╗░
-██╔══██╗██║    ██╔════╝████╗░██║██╔════╝░██║████╗░██║██╔════╝██╔════╝██╔══██╗
-███████║██║    █████╗░░██╔██╗██║██║░░██╗░██║██╔██╗██║█████╗░░█████╗░░██████╔╝
-██╔══██║██║    ██╔══╝░░██║╚████║██║░░╚██╗██║██║╚████║██╔══╝░░██╔══╝░░██╔══██╗
-██║░░██║██║    ███████╗██║░╚███║╚██████╔╝██║██║░╚███║███████╗███████╗██║░░██║
-╚═╝░░╚═╝╚═╝    ╚══════╝╚═╝░░╚══╝░╚═════╝░╚═╝╚═╝░░╚══╝╚══════╝╚══════╝╚═╝░░╚═╝
+**Notebooks and small modules from Python fundamentals to LLM application building, organized by topic. Classical ML algorithms are implemented from scratch before using the library version.**
 
-        ░░░░░░░░░░  J O U R N E Y  ░░░░░░░░░░
-```
+This is my learning log. The projects built on top of it live in their own repositories (linked below).
 
-### *Not a course. Not a bootcamp. A paper trail of someone becoming an AI engineer.*
+## Contents
 
-</div>
+| # | Topic | What's inside |
+|---|---|---|
+| 01 | [Python fundamentals](01_python_basics) | Data structures, functions, file I/O and exceptions, OOP and inheritance, dunder methods, decorators and properties, modules, iterators and generators, regex, virtual environments, a small `ml_utils` module |
+| 02 | [NumPy and pandas](02_numpy_pandas) | Arrays and broadcasting, Series and DataFrames, data cleaning, `groupby` |
+| 03 | [Matplotlib and Seaborn](03_matplotlib_seaborn) | Line, bar, scatter and subplot layouts, heatmaps, training-curve plots |
+| 04 | [Exploratory data analysis](04_eda) | End-to-end EDA on the Titanic dataset |
+| 05 | [ML algorithms from scratch](05_ml_scratch) | Gradient descent, linear and logistic regression, KNN, K-Means, PCA, SVM, train/test split and scalers, all in NumPy |
+| 06 | [ML with scikit-learn](06_ml_sklearn) | The same algorithms with scikit-learn, plus decision trees, XGBoost and voting ensembles |
+| 07 | [LangChain](LangChain) | Prompts and chains; document loaders (PDF, web, CSV, YouTube, directory); text splitters (recursive, token, semantic, chunk-size experiment); conversation memory; vector-store retrievers |
 
----
+## Where this went next
 
-> **"The best way to learn AI is to build in public, fail in public, and commit every single day."**
->
-> This repo is proof of that. Every folder is a topic I wrestled with, understood, and coded from scratch.
-> No shortcuts. No copy-paste from tutorials without understanding.
-> Just clean code and forward momentum.
+| Skill | Applied in |
+|---|---|
+| RAG: hybrid retrieval, reranking, citations | [gsstb-rag](https://github.com/krish-patel-ai/gsstb-rag), [AI-Codebase-Explainer](https://github.com/krish-patel-ai/AI-Codebase-Explainer) |
+| Agents and LangGraph | [Autonomous-coding-agent](https://github.com/krish-patel-ai/Autonomous-coding-agent), [Autoreview-AI](https://github.com/krish-patel-ai/Autoreview-AI) |
+| Transformers and fine-tuning with PyTorch | [TicketMind-AI](https://github.com/krish-patel-ai/TicketMind-AI) |
 
----
+## Up next
 
-## 📍 Where This is Going
+- Fine-tuning with LoRA / QLoRA
+- Serving models and agents behind FastAPI, in Docker
+- Evaluation for LLM pipelines
+- MLOps fundamentals
 
-This isn't a static learning repo. It's a living document.
+## How I work through a topic
 
-I started with Python basics. I'm heading toward building and deploying production LLM systems.
-Every week, a new folder gets added. Every commit is a step forward.
+1. Implement the idea from scratch, with only NumPy where possible.
+2. Re-implement it with the standard library and compare results.
+3. Only mark a topic done once I have built something with it.
 
-**End goal:** Land an AI Engineer internship at a Bangalore AI startup by June 2026 — and document every step of the journey here.
+## Running the notebooks
 
----
-
-## 🗺️ Roadmap
-
-```text
-FOUNDATIONS                          STATUS
-─────────────────────────────────────────────────────
-01 │ Python Basics                   ████████████  ✅ Done
-02 │ NumPy + Pandas                  ████████████  ✅ Done
-03 │ Matplotlib + Seaborn            ████████████  ✅ Done
-04 │ Exploratory Data Analysis       ████████████  ✅ Done
-05 │ ML Algorithms from Scratch      ████████████  ✅ Done
-06 │ ML with Scikit-Learn            ████████████  ✅ Done
-
-GOING DEEPER                         STATUS
-─────────────────────────────────────────────────────
-07 │ Deep Learning + PyTorch         ████████████  ✅ Done
-08 │ NLP Fundamentals                ████████████  ✅ Done
-09 │ Transformers from Scratch       ████████████  ✅ Done
-10 │ HuggingFace Ecosystem           ████████████  ✅ Done
-
-LLM & PRODUCTION AI                  STATUS
-─────────────────────────────────────────────────────
-11 │ LangChain + LlamaIndex          ████████████  ✅ Done
-12 │ RAG Pipelines + Vector DBs      ████████████  ✅ Done
-13 │ Fine-tuning with LoRA/QLoRA     ░░░░░░░░░░░░  🔜 Next
-14 │ Agentic AI + LangGraph          ░░░░░░░░░░░░  🔜 Next
-15 │ Voice AI + Whisper              ░░░░░░░░░░░░  🔜 Next
-16 │ Deployment: FastAPI + Docker    ░░░░░░░░░░░░  🔜 Next
-17 │ MLOps Fundamentals              ░░░░░░░░░░░░  🔜 Next
+```bash
+git clone https://github.com/krish-patel-ai/ai-engineer-journey.git
+cd ai-engineer-journey
+python -m venv .venv && source .venv/bin/activate
+pip install jupyter numpy pandas matplotlib seaborn scikit-learn xgboost
+jupyter lab
 ```
 
----
-
-## 🧠 Philosophy
-
-Most people learn AI by watching videos and running notebooks.
-I learn by **breaking things and building them back.**
-
-Rules I follow in this repo:
-- Every algorithm gets implemented from scratch **before** using a library
-- No topic is marked done until I can build something with it
-- Commit messages are meaningful — not just "update"
+The LangChain notebooks also need `langchain`, `langchain-community`, `langchain-groq` and a `GROQ_API_KEY`.
 
 ---
 
-<div align="center">
-
-*If this repo helped you or you're on a similar journey — drop a ⭐*
-*It costs nothing and means everything to an indie learner.*
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krish-patel-4951713b3/)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/krish-patel-4951713b3/) · MIT licensed
