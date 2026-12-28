@@ -38,9 +38,6 @@ Every week, a new folder gets added. Every commit is a step forward.
 
 ## 🗺️ Roadmap
 
-```
-## 🗺️ Roadmap
-
 ```text
 FOUNDATIONS                          STATUS
 ─────────────────────────────────────────────────────
